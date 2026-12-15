@@ -117,7 +117,7 @@ limitations under the License.
     <rat.consoleOutput>true</rat.consoleOutput>
     <!-- configuration specific to this pom -->
     <revelc.min-build-jdk>${maven.compiler.release}</revelc.min-build-jdk>
-    <revelc.min-build-mvn>3.9.16</revelc.min-build-mvn>
+    <revelc.min-build-mvn>3.9.0</revelc.min-build-mvn>
     <revelc.releaseArgs />
     <!-- sortpom-maven-plugin configuration -->
     <sort.createBackupFile>false</sort.createBackupFile>
@@ -141,9 +141,9 @@ limitations under the License.
     <surefire.failIfNoSpecifiedTests>false</surefire.failIfNoSpecifiedTests>
     <!-- version management for plugins and dependencies specified by this pom -->
     <version.apache-rat-plugin>0.18</version.apache-rat-plugin>
-    <version.build-helper-maven-plugin>3.8.0</version.build-helper-maven-plugin>
+    <version.build-helper-maven-plugin>3.9.0</version.build-helper-maven-plugin>
     <version.central-publishing-maven-plugin>0.12.0</version.central-publishing-maven-plugin>
-    <version.exec-maven-plugin>3.7.0</version.exec-maven-plugin>
+    <version.exec-maven-plugin>3.8.0</version.exec-maven-plugin>
     <version.extra-enforcer-rules>1.13.0</version.extra-enforcer-rules>
     <version.formatter-maven-plugin>2.29.0</version.formatter-maven-plugin>
     <version.impsort-maven-plugin>1.13.0</version.impsort-maven-plugin>
@@ -163,7 +163,7 @@ limitations under the License.
     <version.maven-invoker-plugin>3.10.1</version.maven-invoker-plugin>
     <version.maven-jar-plugin>3.5.1</version.maven-jar-plugin>
     <version.maven-javadoc-plugin>3.12.0</version.maven-javadoc-plugin>
-    <version.maven-plugin-api>3.10.2</version.maven-plugin-api>
+    <version.maven-plugin-api>3.10.3</version.maven-plugin-api>
     <version.maven-plugin-tools>3.16.0</version.maven-plugin-tools>
     <version.maven-project-info-reports-plugin>3.9.0</version.maven-project-info-reports-plugin>
     <version.maven-release-plugin>3.3.1</version.maven-release-plugin>
@@ -173,13 +173,13 @@ limitations under the License.
     <version.maven-scm-publish-plugin>3.3.0</version.maven-scm-publish-plugin>
     <version.maven-site-plugin>3.22.0</version.maven-site-plugin>
     <version.maven-source-plugin>3.4.0</version.maven-source-plugin>
-    <version.maven-surefire-plugin>3.6.1</version.maven-surefire-plugin>
+    <version.maven-surefire-plugin>3.7.0</version.maven-surefire-plugin>
     <version.modernizer-maven-plugin>3.5.0</version.modernizer-maven-plugin>
     <version.site-maven-plugin>0.12</version.site-maven-plugin>
     <version.sortpom-maven-plugin>4.0.0</version.sortpom-maven-plugin>
     <version.spotbugs-annotations>4.10.5</version.spotbugs-annotations>
     <version.spotbugs-maven-plugin>4.10.5.0</version.spotbugs-maven-plugin>
-    <version.versions-maven-plugin>2.25.3</version.versions-maven-plugin>
+    <version.versions-maven-plugin>2.26.0</version.versions-maven-plugin>
   </properties>
   <dependencyManagement>
     <dependencies>
