@@ -117,7 +117,7 @@ limitations under the License.
     <rat.consoleOutput>true</rat.consoleOutput>
     <!-- configuration specific to this pom -->
     <revelc.min-build-jdk>${maven.compiler.release}</revelc.min-build-jdk>
-    <revelc.min-build-mvn>3.9.16</revelc.min-build-mvn>
+    <revelc.min-build-mvn>3.9.0</revelc.min-build-mvn>
     <revelc.releaseArgs />
     <!-- sortpom-maven-plugin configuration -->
     <sort.createBackupFile>false</sort.createBackupFile>
