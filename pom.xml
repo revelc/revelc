@@ -144,7 +144,7 @@ limitations under the License.
     <version.build-helper-maven-plugin>3.9.0</version.build-helper-maven-plugin>
     <version.central-publishing-maven-plugin>0.12.0</version.central-publishing-maven-plugin>
     <version.exec-maven-plugin>3.8.0</version.exec-maven-plugin>
-    <version.extra-enforcer-rules>1.13.0</version.extra-enforcer-rules>
+    <version.extra-enforcer-rules>1.14.0</version.extra-enforcer-rules>
     <version.formatter-maven-plugin>2.29.0</version.formatter-maven-plugin>
     <version.impsort-maven-plugin>1.13.0</version.impsort-maven-plugin>
     <version.junit>6.1.3</version.junit>
